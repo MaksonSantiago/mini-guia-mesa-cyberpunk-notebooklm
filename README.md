@@ -1,18 +1,18 @@
 # mini-guia-mesa-cyberpunk-notebooklm
 Desafio da DIO para criação de um NotebookLM com curadoria de fontes e a organização de conhecimento.
 
-Contexto e Objetivos: 
+### Contexto e Objetivos: 
 A ideia da criação desse notebook foi auxiliar na criação de uma mesa de rpg de cyberpunk red. O objetivo desse projeto é conseguir mestrar uma mesa mesmo sendo iniciante, utilizando os prompts para solicitar um guia de por onde percorrer para mestrar uma boa sessão. Assim me aprofundando mais nesse universo do rpg e desenvolvendo melhor meus prompts para IA.
 
-Curadoria e Fontes:
+### Curadoria e Fontes:
 [Cyberpunk_RED_Easy_Mode.pdf](https://github.com/user-attachments/files/30965013/Cyberpunk_RED_Easy_Mode.pdf)
 https://www.roleplayingtips.com/adventure-building-campaigns/building-better-adventures-with-cyberpunks-beat-chart/
 https://www.reddit.com/r/cyberpunkred/comments/zq2bij/gms_guide_to_cyberpunk_red_415_netrunning_help/
 
-Engenharia de prompts e "Cicatrizes":
+### Engenharia de prompts e "Cicatrizes":
 Como meu cenário é bem específico, detalhei em prompt para a IA minha situação, como necessidades e adaptações necessárias de limitações referente ao sistema.
 
-Prompt 1:
+#### Prompt 1:
 
 Sou um mestre iniciante, essa é a primeira mesa que eu pretendo mestrar, planejo que a mesa tenha 2 a 3 jogadores, que também são iniciantes e não estão acostumados com o sistema e nem com o mundo de cyberpunk.
 Você vai guiar e instruir como eu devo seguir e adaptar o universo e o livro de CYBERPUNK RED  com os recursos  que estão disponíveis.
@@ -22,7 +22,7 @@ Destaque meios de criação dos personagens, tanto para o mestre como para os jo
 Traga possibilidades da construção dos personagens também, considerando sem homebrew, adaptando só pelo material base, e com homebrew.
 Tenha em mente que temos só dados 4 dados d4, 4 dados d6, 4 dados d8, 4 dados d10, 4 dados d12, 4 dados d20, 4 dados d100.
 
-Resposta 1:
+#### Resposta 1:
 
 Mestrar Cyberpunk RED pela primeira vez é uma jornada emocionante. O sistema é projetado para ser cinematográfico e letal, focando mais na sobrevivência e no estilo do que em ser um herói clássico. Como você tem um grupo pequeno (2 a 3 jogadores) e iniciante, aqui está um roteiro completo para sua primeira campanha.
 
@@ -74,12 +74,12 @@ Apesar de você possuir vários tipos de dados, o sistema **Cyberpunk RED usa qu
 *   **Ferramentas Gratuitas:** Utilize o **Cyberpunk RED Companion App** para gerenciar fichas e o gerador de NPCs online para criar inimigos rapidamente sem precisar montar fichas do zero.
 *   **Primeira Aventura:** Recomendo começar com o PDF gratuito **Cyberpunk RED Easy Mode**, que traz regras simplificadas e uma missão pronta ("Getting Paid") ideal para introduzir o grupo.
 
-Prompt 2:
+#### Prompt 2:
 
 Qual estrutura de desenvolvimento posso usar, exemplo (primeiro faço historia, depois  defino jogadores...)?
 Detalhe mais sobre essa primeira aventura, que inclui essa missão pronta  "getting paid".
 
-Resposta 2:
+#### Resposta 2:
 
 Para estruturar o desenvolvimento da sua primeira mesa de **Cyberpunk RED**, a recomendação ideal para iniciantes é seguir um fluxo que une a ambientação à história pessoal dos personagens, garantindo que o mundo pareça vivo e perigoso desde o início.
 
@@ -118,12 +118,12 @@ Após realizarem um roubo bem-sucedido nas docas, os personagens estão aguardan
 **Consequências e Recompensas:**
 Se os jogadores deixarem policiais vivos e não negociarem, eles terminarão a aventura com **recompensas (bounties) por suas cabeças**. Isso pode aumentar a reputação de certas classes, como **Rockerboys** e **Mídias**, que ganham prestígio ao serem caçados pelo estado. A missão termina garantindo que o grupo tenha dinheiro para o aluguel, mas possivelmente novos inimigos mortais para a próxima sessão.
 
-Prompt 3:
+#### Prompt 3:
 
 Então seria só uma sessão de 30 minutos no dia?
 Como a missão já vai tá desenvolvida, no caso se eu for usar a getting paid, a primeira coisa que eu faço e explicar o universo pra os jogadores, ou explicar as classes e criar primeiro o personagem deles?
 
-Resposta 3:
+#### Resposta 3:
 
 Não, a sessão não durará apenas 30 minutos. O conceito de **30 minutos** refere-se a cada "Beat" (batida ou cena) individual dentro de uma estrutura maior chamada **Gráfico de Beats (Beat Chart)**.
 
@@ -149,7 +149,7 @@ Para jogadores iniciantes, a recomendação é seguir uma ordem que gere **imers
 
 **Dica para o Mestre:** O *Cyberpunk RED* é um jogo de "Caper" (Golpe/Assalto). O objetivo não é salvar o mundo, mas sim garantir o dinheiro do aluguel e sobreviver a mais um dia na rua. Se os jogadores ficarem perdidos, lembre-os de que eles são profissionais tentando ser pagos por um trabalho que já realizaram.
 
-Prompt  4:
+#### Prompt  4:
 
 Tá, veja se a estrutura que eu entendi faz sentido então.
 Eu quero fazer a introdução e explicação para criar os personagens em uma call, vou ler as paginas que você destacou, separar as imagens dela para  mostrar na call como referência visual.
@@ -157,7 +157,7 @@ Depois que ler as páginas e separá-las, vou primeiro apresentar o universo, de
 É isso?
 E outra, a gente vai jogar presencial, eu não tenho material nenhum além dos dados que eu citei pra jogar, faz sentido e até onde juntar o digital com o presencial nas sessões? é bom imprimir o papel das fichas?
 
-Resposta 4:
+#### Resposta 4:
 
 Essa estrutura faz total sentido e é, na verdade, a forma mais recomendada para introduzir novos jogadores ao clima denso de **Cyberpunk RED**. Como você vai mestrar presencialmente, mas quer usar recursos digitais para a preparação, aqui está como organizar isso e integrar os dois mundos:
 
@@ -191,3 +191,45 @@ Embora você tenha um kit completo (d4 a d100), o **Cyberpunk RED usa quase excl
 *   **d100:** Raramente usado, exceto se você quiser consultar tabelas aleatórias de encontros ou mercados. 
 
 **Dica final:** Comece com a aventura **"Getting Paid"** do *Easy Mode*. Ela foi feita para ser um tutorial tanto para o mestre quanto para os jogadores, introduzindo as regras de combate e investigação de forma gradual.
+
+
+### Miniguia de estudo:
+## 1. Resumos Estruturados do Assunto
+#### A. Fluxo de Preparação e Execução (Sessão Zero + Sessão Presencial)
+**Sessão Zero (Call Online):**
+
+**Ambientação e Lore:** Apresentação do universo no Tempo do Vermelho (ano 2045) e os pilares de Night City (Estilo sobre Substância, Atitude é Tudo, Viva no Limite).
+
+**Explicação das Funções (Roles):** Apresentar a dinâmica de atuação na rua (Solo, Técnico, Netrunner, etc.).
+
+**Criação Rápida (Método Rato de Rua / Streetrat):** Escolha da função + 1 rolagens de 1d10 para definir a tabela de atributos otimizados (sem distribuição manual complexa).
+
+**Caminho de Vida (Lifepath):** Rolagem de histórico (amigos, inimigos, motivações), gerando ganchos narrativos prontos para o mestre.
+
+**Preparação Presencial (Digital + Papel):**
+
+**Material Impresso:** Fichas em papel (essenciais para controle dinâmico de PONTOS DE VIDA e ABRASÃO DE ARMADURA).
+
+**Apoio Digital:** Uso do Cyberpunk RED Companion App nos celulares e notebook/tablet do mestre para exibir Screamsheets (jornais/missões) e imagens de apoio.
+
+**Mapas Simplificados:** Grid desenhado em folha ofício (1 quadrado = 2 metros) ou os mapas do Easy Mode.
+
+#### B. Estrutura Narrativa: O Gráfico de Beats (Beat Chart)
+A narrativa de Cyberpunk RED é estruturada em Beats (cenas de ~30 minutos). Uma sessão de 2h30 a 3h combina cerca de 5 beats:
+
+**Hook (O Gancho):** Início dinâmico que força o grupo a agir (ex: a chamada suspeita de Lazlo).
+
+**Desenvolvimento:** Investigação, roleplay ou obtenção de informações.
+
+**Cliffhanger:** Tensão imediata (emboscada, perseguição, tiroteio).
+
+**Clímax:** O confronto ou decisão decisiva (invadir o armazém fortificado).
+
+**Resolução:* Pagamento (ou golpe), consequências com inimigos e cobrança do aluguel.
+
+#### C. Missão Inicial Recomendada: "Getting Paid" (Cyberpunk RED Easy Mode)
+**Premissa:** Os PCs cumpriram um serviço, mas o intermediário (Lazlo) foi emboscado por policiais corruptos que tentam dar um golpe no grupo.
+
+**Mecânicas Ensinadas:** Testes de Percepção Humana (DV17), identificação de falsificação, combate tático, infiltração e negociação.
+
+**Múltiplas Abordagens:** Incentiva a resolução por Violência, Furtividade, Diplomacia ou Planos Criativos (Dificuldades DV15 / DV17).
