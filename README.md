@@ -197,39 +197,48 @@ Embora você tenha um kit completo (d4 a d100), o **Cyberpunk RED usa quase excl
 ## 1. Resumos Estruturados do Assunto
 #### A. Fluxo de Preparação e Execução (Sessão Zero + Sessão Presencial)
 **Sessão Zero (Call Online):**
-
-**Ambientação e Lore:** Apresentação do universo no Tempo do Vermelho (ano 2045) e os pilares de Night City (Estilo sobre Substância, Atitude é Tudo, Viva no Limite).
-
-**Explicação das Funções (Roles):** Apresentar a dinâmica de atuação na rua (Solo, Técnico, Netrunner, etc.).
-
-**Criação Rápida (Método Rato de Rua / Streetrat):** Escolha da função + 1 rolagens de 1d10 para definir a tabela de atributos otimizados (sem distribuição manual complexa).
-
-**Caminho de Vida (Lifepath):** Rolagem de histórico (amigos, inimigos, motivações), gerando ganchos narrativos prontos para o mestre.
-
-**Preparação Presencial (Digital + Papel):**
-
-**Material Impresso:** Fichas em papel (essenciais para controle dinâmico de PONTOS DE VIDA e ABRASÃO DE ARMADURA).
-
-**Apoio Digital:** Uso do Cyberpunk RED Companion App nos celulares e notebook/tablet do mestre para exibir Screamsheets (jornais/missões) e imagens de apoio.
-
-**Mapas Simplificados:** Grid desenhado em folha ofício (1 quadrado = 2 metros) ou os mapas do Easy Mode.
+*   **Ambientação e Lore:** Apresentação do universo no Tempo do Vermelho (ano 2045) e os pilares de Night City (Estilo sobre Substância, Atitude é Tudo, Viva no Limite).
+*   **Explicação das Funções (Roles):** Apresentar a dinâmica de atuação na rua (Solo, Técnico, Netrunner, etc.).
+*   **Criação Rápida (Método Rato de Rua / Streetrat):** Escolha da função + 1 rolagens de 1d10 para definir a tabela de atributos otimizados (sem distribuição manual complexa).
+*   **Caminho de Vida (Lifepath):** Rolagem de histórico (amigos, inimigos, motivações), gerando ganchos narrativos prontos para o mestre.
+*   **Preparação Presencial (Digital + Papel):**
+*   **Material Impresso:** Fichas em papel (essenciais para controle dinâmico de PONTOS DE VIDA e ABRASÃO DE ARMADURA).
+*   **Apoio Digital:** Uso do Cyberpunk RED Companion App nos celulares e notebook/tablet do mestre para exibir Screamsheets (jornais/missões) e imagens de apoio.
+*   **Mapas Simplificados:** Grid desenhado em folha ofício (1 quadrado = 2 metros) ou os mapas do Easy Mode.
 
 #### B. Estrutura Narrativa: O Gráfico de Beats (Beat Chart)
 A narrativa de Cyberpunk RED é estruturada em Beats (cenas de ~30 minutos). Uma sessão de 2h30 a 3h combina cerca de 5 beats:
-
-**Hook (O Gancho):** Início dinâmico que força o grupo a agir (ex: a chamada suspeita de Lazlo).
-
-**Desenvolvimento:** Investigação, roleplay ou obtenção de informações.
-
-**Cliffhanger:** Tensão imediata (emboscada, perseguição, tiroteio).
-
-**Clímax:** O confronto ou decisão decisiva (invadir o armazém fortificado).
-
-**Resolução:* Pagamento (ou golpe), consequências com inimigos e cobrança do aluguel.
+*   **Hook (O Gancho):** Início dinâmico que força o grupo a agir (ex: a chamada suspeita de Lazlo).
+*   **Desenvolvimento:** Investigação, roleplay ou obtenção de informações.
+*   **Cliffhanger:** Tensão imediata (emboscada, perseguição, tiroteio).
+*   **Clímax:** O confronto ou decisão decisiva (invadir o armazém fortificado).
+*   **Resolução:** Pagamento (ou golpe), consequências com inimigos e cobrança do aluguel.
 
 #### C. Missão Inicial Recomendada: "Getting Paid" (Cyberpunk RED Easy Mode)
-**Premissa:** Os PCs cumpriram um serviço, mas o intermediário (Lazlo) foi emboscado por policiais corruptos que tentam dar um golpe no grupo.
+*   **Premissa:** Os PCs cumpriram um serviço, mas o intermediário (Lazlo) foi emboscado por policiais corruptos que tentam dar um golpe no grupo.
+*   **Mecânicas Ensinadas:** Testes de Percepção Humana (DV17), identificação de falsificação, combate tático, infiltração e negociação.
+*   **Múltiplas Abordagens:** Incentiva a resolução por Violência, Furtividade, Diplomacia ou Planos Criativos (Dificuldades DV15 / DV17).
 
-**Mecânicas Ensinadas:** Testes de Percepção Humana (DV17), identificação de falsificação, combate tático, infiltração e negociação.
+## 2. Glossário de Principais Conceitos
+*   **Tempo do Vermelho:** Período do universo Cyberpunk situado por volta de 2045, marcado por réplicas de detritos atmosféricos avermelhados, escassez de recursos e reconstrução corporativa.
+*   **Beat Chart (Gráfico de Beats):** Método de organização de sessão que divide a aventura em blocos de tempo/tensão (~30 minutos por beat).
+*   **Método Rato de Rua (Streetrat):** Sistema de criação rápida de personagens utilizando tabelas fixas com base em 1d10, evitando alocação detalhada de pontos no início.
+*   **Caminho de Vida (Lifepath):** Sistema de rolagens de tabelas que gera o passado, rivalidades, amores e tragédias do personagem, servindo como combustível para a história do mestre.
+*   **DV (Valor de Dificuldade):** O número-alvo a ser alcançado ou superado na rolagem de Atributo + Perícia + 1d10.
+*   **Abrasão de Armadura (Armor SP Reduction):** Regra em que a proteção da armadura diminui à medida que sofre danos perfurantes durante os combates.
+*   **Screamsheet (Gritanúncio):** Folhetos digitais ou jornais de leitura rápida no universo Cyberpunk, usados pelo mestre para entregar notícias, ganchos e contratos aos jogadores.
 
-**Múltiplas Abordagens:** Incentiva a resolução por Violência, Furtividade, Diplomacia ou Planos Criativos (Dificuldades DV15 / DV17).
+## 3. Conjunto de Prompts Reutilizáveis para Futuras Revisões
+Pode reutilizar ou adaptar estes prompts diretamente no Gemini ou NotebookLM para preparar novas sessões e tirar dúvidas de regras:
+
+### Prompt 1: Gerador de Ganchos com base no Lifepath:
+Atue como um Mestre especialista em Cyberpunk RED. Com base nos dados do Caminho de Vida (Lifepath) do meu jogador [Descreva resumidamente o amigo/inimigo ou evento do histórico], crie 3 opções de Ganchos (Hooks) de missão de até 30 minutos usando a estrutura de Beat Chart para introduzi-lo na história.
+
+### Prompt 2: Resumo e Tabela de Dificuldade (DV) Rápida:
+Preciso improvisar um teste no Cyberpunk RED. Liste para mim uma tabela sintética de Valores de Dificuldade (DV) para ações Fáceis, Médias, Difíceis e Quase Impossíveis, indicando 3 exemplos de perícias comuns para cada nível.
+
+### Prompt 3: Adaptação de Inimigos / NPCs no Improviso:
+Crie uma ficha simplificada de combate para um grupo de 3 NPCs do tipo [Ex: Capangas de Gangue de Bairro / Policiais Corruptos] adequados para 3 jogadores iniciantes em Cyberpunk RED. Inclua apenas: HP, Armadura (SP), Arma principal, Dano (em d6) e Bônus de Ataque (+X).
+
+### Prompt 4: Estruturador de Sessão em Beat Chart:
+Quero planejar uma sessão de [Inserir duração, ex: 3 horas] de Cyberpunk RED. Crie um Roteiro de Beat Chart dividido em [Inserir número de beats, ex: 6 beats de 30 min] contendo Hook, Desenvolvimento, Cliffhanger, Clímax e Resolução para o tema: [Inserir tema, ex: Infiltração em uma clínica de Cyberware clandestina].
